@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="id">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>
+   Project Scheduling — Kantin FT
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <nav>
+   <b>
+    Project Scheduling
+   </b>
+   <div>
+    <button onclick="window.print()">
+     Unduh PDF
+    </button>
+   </div>
+  </nav>
+  <main class="catalog">
+   <section class="page s1" id="slide-1">
+    <header>
+     <h2>
+      PROJECT
+      <br/>
+      SCHEDULING
+     </h2>
+    </header>
+    <div class="covergrid">
+     <div>
+      <p class="subtitle">
+       Pengembangan Aplikasi Pemesanan Kantin Fakultas Teknik
+      </p>
+      <div class="names">
+       <b>
+        Anggota kelompok
+       </b>
+       <p>
+        Zahra Elfatima  |  24/535709/TK/59448
+        <br/>
+        Putri Tajudin  |  24/535824/TK/59469
+       </p>
+      </div>
+     </div>
+    </div>
+    <div class="pill">
+     PERENCANAAN PROYEK
+    </div>
+   </section>
+   <section class="page s2" id="slide-2">
+    <header>
+     <h2>
+      GAMBARAN PROYEK
+     </h2>
+    </header>
+    <p class="lead">
+     Satu aplikasi untuk pemesanan makanan dari berbagai tenant kantin FT, pembayaran digital, dan laporan penjualan.
+    </p>
+    <div class="cols">
+     <article class="panel">
+      <h3>
+       Tujuan
+      </h3>
+      <ul>
+       <li>
+        Mempermudah pemesanan bagi mahasiswa, dosen, dan tendik.
+       </li>
+       <li>
+        Memusatkan informasi kantin dan menu.
+       </li>
+       <li>
+        Menyediakan pembayaran QRIS dan transfer bank.
+       </li>
+       <li>
+        Membantu tenant mengelola pesanan dan omzet harian.
+       </li>
+       <li>
+        Meningkatkan efisiensi pelayanan kantin.
+       </li>
+      </ul>
+     </article>
+     <article class="panel">
+      <h3>
+       Stakeholder
+      </h3>
+      <ul>
+       <li>
+        Mahasiswa, dosen, dan tendik sebagai pembeli.
+       </li>
+       <li>
+        Tenant mengelola menu, pesanan, dan omzet.
+       </li>
+       <li>
+        Pengelola kantin mengawasi kegiatan operasional.
+       </li>
+       <li>
+        Fakultas Teknik memiliki proyek dan memberikan persetujuan.
+       </li>
+       <li>
+        Payment gateway mendukung pembayaran digital.
+       </li>
+       <li>
+        Tim pengembang merancang, membangun, dan menerapkan aplikasi.
+       </li>
+      </ul>
+     </article>
+    </div>
+    <p class="note">
+     Validasi kebutuhan diprioritaskan pada pembeli, tenant, dan Fakultas Teknik.
+    </p>
+   </section>
+   <section class="page s3" id="slide-3">
+    <header>
+     <h2>
+      KEBUTUHAN SISTEM
+     </h2>
+    </header>
+    <div class="cols requirements">
+     <article class="panel">
+      <h3>
+       14 kebutuhan fungsional
+      </h3>
+      <table>
+       <tr>
+        <th>
+         ID
+        </th>
+        <th>
+         Kebutuhan
+        </th>
+        <th>
+         Aktor
+        </th>
+       </tr>
+       <tr>
+        <td>
+         FR-01
+        </td>
+        <td>
+         Registrasi dan login pengguna
+        </td>
+        <td>
+         Pembeli, tenant, admin
+        </td>
+       </tr>
+       <tr>
+        <td>
+         FR-02
+        </td>
+        <td>
+         Menampilkan daftar tenant kantin
+        </td>
+        <td>
+         Pembeli
+        </td>
+       </tr>
+       <tr>
+        <td>
+         FR-03
+        </td>
+        <td>
+         Menampilkan menu dan harga makanan
+        </td>
+        <td>
+         Pembeli
+        </td>
+       </tr>
+       <tr>
+        <td>
+         FR-04
+        </td>
+        <td>
+         Menampilkan ketersediaan menu
+        </td>
+        <td>
+         Pembeli
+        </td>
+       </tr>
+       <tr>
+        <td>
+         FR-05
+        </td>
+        <td>
+         Membuat dan mengelola pesanan
+        </td>
+        <td>
+         Pembeli
+        </td>
+       </tr>
+       <tr>
+        <td>
+         FR-06
+        </td>
+        <td>
+         Melakukan pembayaran QRIS
+        </td>
+        <td>
+         Pembeli
+        </td>
+       </tr>
+       <tr>
+        <td>
+         FR-07
+        </td>
+        <td>
+         Melakukan pembayaran transfer bank
+        </td>
+        <td>
+         Pembeli
+        </td>
+       </tr>
+       <tr>
+        <td>
+         FR-08
+        </td>
+        <td>
+         Melihat status dan riwayat pesanan
+        </td>
+        <td>
+         Pembeli
+        </td>
+       </tr>
+       <tr>
+        <td>
+         FR-09
+        </td>
+        <td>
+         Mengelola menu dan harga
+        </td>
+        <td>
+         Tenant
+        </td>
+       </tr>
+       <tr>
+        <td>
+         FR-10
+        </td>
+        <td>
+         Mengelola ketersediaan makanan
+        </td>
+        <td>
+         Tenant
+        </td>
+       </tr>
+       <tr>
+        <td>
+         FR-11
+        </td>
+        <td>
+         Menerima dan memperbarui status pesanan
+        </td>
+        <td>
+         Tenant
+        </td>
+       </tr>
+       <tr>
+        <td>
+         FR-12
+        </td>
+        <td>
+         Melihat laporan omzet harian
+        </td>
+        <td>
+         Tenant
+        </td>
+       </tr>
+       <tr>
+        <td>
+         FR-13
+        </td>
+        <td>
+         Mengelola data tenant dan pengguna
+        </td>
+        <td>
+         Admin
+        </td>
+       </tr>
+       <tr>
+        <td>
+         FR-14
+        </td>
+        <td>
+         Memantau transaksi dan aktivitas sistem
+        </td>
+        <td>
+         Admin
+        </td>
+       </tr>
+      </table>
+     </article>
+     <div>
+      <article class="panel">
+       <h3>
+        7 kebutuhan nonfungsional
+       </h3>
+       <table>
+        <tr>
+         <th>
+          Aspek
+         </th>
+         <th>
+          Kebutuhan
+         </th>
+        </tr>
+        <tr>
+         <td>
+          Security
+         </td>
+         <td>
+          Melindungi informasi pengguna dan transaksi
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Performance
+         </td>
+         <td>
+          Mampu menangani pesanan secara bersamaan
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Usability
+         </td>
+         <td>
+          Mudah digunakan oleh pembeli dan tenant
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Availability
+         </td>
+         <td>
+          Dapat diakses selama operasional kantin
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Reliability
+         </td>
+         <td>
+          Informasi pesanan dan transaksi tercatat secara akurat
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Scalability
+         </td>
+         <td>
+          Memungkinkan penambahan tenant dan pengguna
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Compatibility
+         </td>
+         <td>
+          Dapat digunakan melalui berbagai perangkat
+         </td>
+        </tr>
+       </table>
+      </article>
+      <article class="panel">
+       <h3>
+        Sumber daya
+       </h3>
+       <ul>
+        <li>
+         9 anggota tim dengan 7 jenis peran
+        </li>
+        <li>
+         Laptop dan perangkat pengujian
+        </li>
+        <li>
+         Figma, IDE, GitHub, dan DBMS
+        </li>
+        <li>
+         Server, hosting, database, dan domain
+        </li>
+        <li>
+         Layanan pembayaran digital
+        </li>
+        <li>
+         Data tenant, menu, harga, pengguna, dan transaksi
+        </li>
+       </ul>
+      </article>
+     </div>
+    </div>
+    <p class="note">
+     Mekanisme transfer bank melalui VA atau konfirmasi serta penyedia pembayaran ditentukan saat analisis. Menu terlaris, laporan bulanan, dan notifikasi merupakan fitur tambahan.
+    </p>
+   </section>
+   <section class="page s4" id="slide-4">
+    <header>
+     <h2>
+      STRUKTUR TIM DAN WBS
+     </h2>
+    </header>
+    <div class="cols diagrams">
+     <article class="panel">
+      <h3>
+       9 anggota dalam 7 peran
+      </h3>
+      <figure>
+       <a href="images/01-struktur-tim.png" target="_blank">
+        <img alt="Struktur tim pengembangan" src="images/01-struktur-tim.png"/>
+       </a>
+       <figcaption>
+        Struktur tim pengembangan
+       </figcaption>
+      </figure>
+      <p>
+       Frontend dan Backend masing-masing memiliki dua anggota. PM, SA, UI/UX, QA, dan DevOps masing-masing memiliki satu anggota.
+      </p>
+     </article>
+     <article class="panel">
+      <h3>
+       6 kelompok pekerjaan
+      </h3>
+      <figure>
+       <a href="images/02-wbs.png" target="_blank">
+        <img alt="Work Breakdown Structure" src="images/02-wbs.png"/>
+       </a>
+       <figcaption>
+        Work Breakdown Structure
+       </figcaption>
+      </figure>
+      <p>
+       Pekerjaan mencakup manajemen proyek, analisis kebutuhan, desain, pengembangan, pengujian, serta deployment dan penutupan proyek.
+      </p>
+     </article>
+    </div>
+    <p class="note">
+     WBS disusun berdasarkan fase untuk memudahkan estimasi dan pembagian tugas. Backend dapat merangkap DevOps jika tim berjumlah delapan orang.
+    </p>
+   </section>
+   <section class="page s5" id="slide-5">
+    <header>
+     <h2>
+      DURASI, PIC DAN DEPENDENSI
+     </h2>
+    </header>
+    <div class="cols schedule">
+     <article class="panel">
+      <h3>
+       19 aktivitas proyek
+      </h3>
+      <table>
+       <tr>
+        <th>
+         ID
+        </th>
+        <th>
+         Aktivitas
+        </th>
+        <th>
+         Durasi
+        </th>
+        <th>
+         PIC
+        </th>
+       </tr>
+       <tr>
+        <td>
+         1.1
+        </td>
+        <td>
+         Project Planning
+        </td>
+        <td>
+         5  hari
+        </td>
+        <td>
+         PM
+        </td>
+       </tr>
+       <tr>
+        <td>
+         1.2
+        </td>
+        <td>
+         Project Monitoring
+        </td>
+        <td>
+         60 hari
+        </td>
+        <td>
+         PM
+        </td>
+       </tr>
+       <tr>
+        <td>
+         2.1
+        </td>
+        <td>
+         Pengumpulan dan analisis kebutuhan
+        </td>
+        <td>
+         4 hari
+        </td>
+        <td>
+         SA
+        </td>
+       </tr>
+       <tr>
+        <td>
+         2.2
+        </td>
+        <td>
+         Dokumentasi dan validasi requirement
+        </td>
+        <td>
+         3 hari
+        </td>
+        <td>
+         SA
+        </td>
+       </tr>
+       <tr>
+        <td>
+         3.1
+        </td>
+        <td>
+         UI/UX Design
+        </td>
+        <td>
+         5 hari
+        </td>
+        <td>
+         UI/UX
+        </td>
+       </tr>
+       <tr>
+        <td>
+         3.2
+        </td>
+        <td>
+         Arsitektur sistem dan database
+        </td>
+        <td>
+         4 hari
+        </td>
+        <td>
+         Backend
+        </td>
+       </tr>
+       <tr>
+        <td>
+         3.3
+        </td>
+        <td>
+         Review dan persetujuan desain
+        </td>
+        <td>
+         1 hari
+        </td>
+        <td>
+         PM, SA
+        </td>
+       </tr>
+       <tr>
+        <td>
+         4.1
+        </td>
+        <td>
+         Autentikasi dan katalog
+        </td>
+        <td>
+         5 hari
+        </td>
+        <td>
+         Frontend, Backend
+        </td>
+       </tr>
+       <tr>
+        <td>
+         4.2
+        </td>
+        <td>
+         Fitur pemesanan makanan
+        </td>
+        <td>
+         8 hari
+        </td>
+        <td>
+         Frontend, Backend
+        </td>
+       </tr>
+       <tr>
+        <td>
+         4.3
+        </td>
+        <td>
+         Integrasi pembayaran
+        </td>
+        <td>
+         6 hari
+        </td>
+        <td>
+         Backend
+        </td>
+       </tr>
+       <tr>
+        <td>
+         4.4
+        </td>
+        <td>
+         Dashboard dan laporan tenant
+        </td>
+        <td>
+         6 hari
+        </td>
+        <td>
+         Frontend, Backend
+        </td>
+       </tr>
+       <tr>
+        <td>
+         4.5
+        </td>
+        <td>
+         Dashboard admin
+        </td>
+        <td>
+         4 hari
+        </td>
+        <td>
+         Frontend, Backend
+        </td>
+       </tr>
+       <tr>
+        <td>
+         5.1
+        </td>
+        <td>
+         System Integration
+        </td>
+        <td>
+         3 hari
+        </td>
+        <td>
+         Frontend, Backend
+        </td>
+       </tr>
+       <tr>
+        <td>
+         5.2
+        </td>
+        <td>
+         System Testing
+        </td>
+        <td>
+         5 hari
+        </td>
+        <td>
+         QA
+        </td>
+       </tr>
+       <tr>
+        <td>
+         5.3
+        </td>
+        <td>
+         User Acceptance Testing (UAT)
+        </td>
+        <td>
+         2 hari
+        </td>
+        <td>
+         QA, SA, stakeholder
+        </td>
+       </tr>
+       <tr>
+        <td>
+         5.4
+        </td>
+        <td>
+         Bug fixing dan regression testing
+        </td>
+        <td>
+         5 hari
+        </td>
+        <td>
+         Developer, QA
+        </td>
+       </tr>
+       <tr>
+        <td>
+         6.1
+        </td>
+        <td>
+         Persiapan server
+        </td>
+        <td>
+         2 hari
+        </td>
+        <td>
+         DevOps
+        </td>
+       </tr>
+       <tr>
+        <td>
+         6.2
+        </td>
+        <td>
+         Deployment
+        </td>
+        <td>
+         1 hari
+        </td>
+        <td>
+         DevOps, Backend
+        </td>
+       </tr>
+       <tr>
+        <td>
+         6.3
+        </td>
+        <td>
+         Pelatihan &amp; Handover
+        </td>
+        <td>
+         3 hari
+        </td>
+        <td>
+         PM, tim
+        </td>
+       </tr>
+      </table>
+     </article>
+     <article class="panel">
+      <h3>
+       Activity sequencing
+      </h3>
+      <figure>
+       <a href="images/03-ketergantungan.png" target="_blank">
+        <img alt="Garis tebal: jalur berpotensi kritis" src="images/03-ketergantungan.png"/>
+       </a>
+       <figcaption>
+        Garis tebal menunjukkan jalur yang berpotensi kritis.
+       </figcaption>
+      </figure>
+      <ul>
+       <li>
+        Pada hubungan Finish-to-Start, aktivitas baru dimulai setelah pekerjaan sebelumnya selesai.
+       </li>
+       <li>
+        Desain UI/UX dan arsitektur dapat berjalan paralel, begitu pula integrasi pembayaran dan dashboard tenant.
+       </li>
+       <li>
+        Monitoring berlangsung selama 60 hari sejak awal dan bukan prasyarat aktivitas lain.
+       </li>
+       <li>
+        Jadwal menggunakan asumsi lima hari kerja per minggu.
+       </li>
+      </ul>
+     </article>
+    </div>
+   </section>
+   <section class="page s6" id="slide-6">
+    <header>
+     <h2>
+      PROJECT SCHEDULING
+     </h2>
+    </header>
+    <div class="charttop">
+     <b>
+      26 NOV 2026 hingga 17 FEB 2027
+     </b>
+     <span>
+      12 minggu atau 60 hari kerja
+     </span>
+    </div>
+    <figure>
+     <a href="images/04-gantt-chart.png" target="_blank">
+      <img alt="Gantt Chart asli dari laporan — GanttPRO" src="images/04-gantt-chart.png"/>
+     </a>
+     <figcaption>
+      Gantt Chart proyek pada GanttPRO
+     </figcaption>
+    </figure>
+    <div class="chartbottom">
+     <p>
+      Jadwal menghubungkan aktivitas, durasi, PIC, dependensi, dan milestone. Pemantauan berlangsung sepanjang proyek.
+     </p>
+     <a class="link" href="https://app.ganttpro.com/shared/gantt/5e73577c2938478e4756eba966d60f1aec9682e0c5a704c79326dbaf180e131f/3402477" target="_blank">
+      Buka Gantt Chart ↗
+     </a>
+    </div>
+   </section>
+   <section class="page s7" id="slide-7">
+    <header>
+     <h2>
+      MILESTONE PROYEK
+     </h2>
+    </header>
+    <p class="lead">
+     Enam milestone berdurasi nol hari dan ditandai dengan simbol belah ketupat pada Gantt Chart.
+    </p>
+    <div class="milestones">
+     <article class="milestone">
+      <h3>
+       <span class="milestone-id">
+        M1
+       </span>
+       Requirements Approved
+      </h3>
+      <p>
+       Seluruh kebutuhan sistem telah didokumentasikan, divalidasi, dan disetujui.
+      </p>
+     </article>
+     <article class="milestone">
+      <h3>
+       <span class="milestone-id">
+        M2
+       </span>
+       System Design Approved
+      </h3>
+      <p>
+       Rancangan UI/UX, arsitektur sistem, dan database telah disetujui.
+      </p>
+     </article>
+     <article class="milestone">
+      <h3>
+       <span class="milestone-id">
+        M3
+       </span>
+       Core Development Completed
+      </h3>
+      <p>
+       Seluruh fitur utama aplikasi telah selesai dikembangkan.
+      </p>
+     </article>
+     <article class="milestone">
+      <h3>
+       <span class="milestone-id">
+        M4
+       </span>
+       System Integration Completed
+      </h3>
+      <p>
+       Seluruh modul dan fitur aplikasi telah berhasil diintegrasikan.
+      </p>
+     </article>
+     <article class="milestone">
+      <h3>
+       <span class="milestone-id">
+        M5
+       </span>
+       Testing Completed
+      </h3>
+      <p>
+       Pengujian sistem, UAT, perbaikan bug, dan pengujian ulang telah selesai dilakukan.
+      </p>
+     </article>
+     <article class="milestone">
+      <h3>
+       <span class="milestone-id">
+        M6
+       </span>
+       Project Handover Completed
+      </h3>
+      <p>
+       Aplikasi telah berhasil diterapkan dan diserahkan kepada pihak pengguna.
+      </p>
+     </article>
+    </div>
+    <p class="note">
+     Setiap milestone bergantung pada penyelesaian aktivitas yang menjadi syarat pencapaiannya.
+    </p>
+   </section>
+   <section class="page s8" id="slide-8">
+    <header>
+     <h2>
+      RISIKO DAN MITIGASI
+     </h2>
+    </header>
+    <article class="panel">
+     <h3>
+      Risiko proyek
+     </h3>
+     <table>
+      <tr>
+       <th>
+        Risiko
+       </th>
+       <th>
+        Dampak
+       </th>
+       <th>
+        Mitigasi
+       </th>
+      </tr>
+      <tr>
+       <td>
+        Kebutuhan pengguna berubah
+       </td>
+       <td>
+        Pekerjaan bertambah dan jadwal mundur
+       </td>
+       <td>
+        Validasi requirement sejak awal
+       </td>
+      </tr>
+      <tr>
+       <td>
+        Integrasi pembayaran terkendala
+       </td>
+       <td>
+        Transaksi tidak dapat berjalan
+       </td>
+       <td>
+        Uji integrasi lebih awal
+       </td>
+      </tr>
+      <tr>
+       <td>
+        Keterlambatan pengembangan
+       </td>
+       <td>
+        Fase berikutnya ikut tertunda
+       </td>
+       <td>
+        Monitoring progress berkala
+       </td>
+      </tr>
+      <tr>
+       <td>
+        Data transaksi tidak akurat
+       </td>
+       <td>
+        Laporan omzet tidak sesuai
+       </td>
+       <td>
+        Pengujian database dan transaksi
+       </td>
+      </tr>
+      <tr>
+       <td>
+        Anggota tim berhalangan
+       </td>
+       <td>
+        Pekerjaan terhambat
+       </td>
+       <td>
+        Dokumentasi dan pembagian tugas yang jelas
+       </td>
+      </tr>
+     </table>
+    </article>
+    <div class="conclusion">
+     <h3>
+      Kesimpulan
+     </h3>
+     <p>
+      Rencana proyek mencakup 19 aktivitas dalam enam kelompok pekerjaan dengan enam milestone. Tim beranggotakan sembilan orang bekerja selama 12 minggu. Aktivitas disusun secara berurutan dan paralel agar pekerjaan selesai sesuai target.
+     </p>
+    </div>
+    <div class="refs">
+     <b>
+      Referensi
+     </b>
+     ·
+     <a href="https://www.pmi.org/learning/library/developing-elaborating-work-breakdown-structures-7241">
+      Norman (2007), WBS — PMI
+     </a>
+     ·
+     <a href="https://www.pmi.org/learning/library/schedule-101-basic-best-practices-6701">
+      Jones (2009), Scheduling 101 — PMI
+     </a>
+     ·
+     <a href="https://help.ganttpro.com/">
+      GanttPRO Help Center
+     </a>
+    </div>
+   </section>
+  </main>
+ </body>
+</html>

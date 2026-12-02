@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Roboto+Condensed:wght@400;500;600;700&display=swap');
+:root{--navy:#203b55;--blue:#41699e;--cream:#f5f0e6;--display:'Barlow Condensed',Impact,'Liberation Sans Narrow',sans-serif;--body:'Roboto Condensed','Arial Narrow','Liberation Sans Narrow',Arial,sans-serif}
+*{box-sizing:border-box}body{margin:0;padding:24px 16px;background:#e8f0f7;font-family:var(--body)}.catalog,nav{width:min(100%,1120px);margin:auto}nav{display:flex;justify-content:space-between;align-items:center;color:var(--navy);margin-bottom:20px}button,.link{background:var(--blue);color:white;border:0;border-radius:30px;padding:10px 20px;font:inherit;cursor:pointer;text-decoration:none}
+.page{position:relative;isolation:isolate;container-type:inline-size;aspect-ratio:16/9;min-height:0;padding:3% 4.5%;margin:0 auto 28px;background:linear-gradient(105deg,#345c8c,#4b7eaf 58%,#98c9df);color:white;box-shadow:0 12px 35px #27487020;font-size:1.9cqw;display:flex;flex-direction:column;gap:1.6cqw}
+.page:is(.s2,.s3,.s5,.s6){color:var(--navy);background:radial-gradient(ellipse at top right,#4b7eaf38,transparent 55%),radial-gradient(ellipse at bottom left,#98c9df38,transparent 48%),var(--cream)}
+.page:is(.s1,.s7)::before{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(circle at 105% 8%,#ffffff16 0 19%,transparent 19.3% 24%,#ffffff28 24.2% 24.6%,transparent 24.8%),radial-gradient(circle at 95% 110%,#ffffff12 0 24%,transparent 24.3% 29%,#ffffff24 29.2% 29.5%,transparent 29.7%)}
+h2,h3,p,figure{margin:0}h2{font:800 6.2cqw/.98 var(--display);letter-spacing:-.025em;text-transform:uppercase}h3{font-size:2.25cqw;line-height:1.1;text-transform:uppercase;margin-bottom:1cqw}p,li{line-height:1.35}ul{margin:0;padding-left:2cqw}li+li{margin-top:.75cqw}.lead{font-size:2.3cqw}.cols{display:grid;grid-template-columns:1fr 1fr;gap:2.2cqw;align-items:start}.panel{min-width:0;color:var(--navy);background:#fffdf8;padding:1.8cqw;border-radius:2cqw}.page table{width:100%;border-collapse:collapse;font-size:1.48cqw;line-height:1.2}th,td{text-align:left;vertical-align:top;padding:.45cqw .5cqw;border-bottom:1px solid #c6d7e3}th{background:#dceaf3}tr:last-child td{border-bottom:0}figure{text-align:center}figure img{display:block;width:100%;object-fit:contain;background:white;border-radius:.6cqw}figcaption{font-size:1.3cqw;margin-top:.5cqw}.note,.pill{position:relative;isolation:isolate;overflow:hidden;background:var(--blue);color:white;border-radius:0 4cqw 4cqw 0;padding:1.15cqw 7cqw 1.15cqw 1.8cqw;font-size:1.65cqw;line-height:1.3}.note::after,.pill::after{content:'';position:absolute;right:-2.5cqw;top:50%;transform:translateY(-50%);width:8cqw;height:8cqw;border-radius:50%;background:var(--cream);z-index:-1}
+.s1{justify-content:center;gap:3.5cqw}.s1 h2{font-size:13cqw}.covergrid{width:75%}.subtitle{font-size:3.8cqw;font-weight:700;line-height:1.15}.names{margin-top:3cqw;font-size:2.1cqw}.names p{margin-top:.7cqw}.s1 .pill{align-self:flex-start;font-size:2cqw;font-weight:700;margin-left:-6.2cqw;padding-left:6.2cqw}
+.s2 .cols{grid-template-columns: .9fr 1.1fr;gap:3cqw;margin-top:1cqw}.s2 .panel:first-child{background:transparent;padding:1.6cqw 2cqw 1.6cqw 0;border-top:3px solid var(--blue);border-radius:0}.s2 .panel:last-child{padding:2.5cqw}.s2 li{font-size:2.15cqw}.s2 .note{margin-top:auto}
+.requirements{grid-template-columns:1.12fr 1fr;gap:1.7cqw}.requirements .panel{padding:1.25cqw}.requirements .panel+.panel{margin-top:1.4cqw}.requirements table{font-size:1.43cqw}.requirements td,.requirements th{padding:.38cqw .4cqw}.requirements .panel ul{font-size:1.5cqw;line-height:1.2}.requirements li+li{margin-top:.3cqw}.s3 .note{font-size:1.48cqw}
+.diagrams{align-items:stretch}.diagrams .panel{display:flex;flex-direction:column;gap:.5cqw}.diagrams h3{font-size:2.5cqw}.diagrams img{height:31cqw}.diagrams p{font-size:1.85cqw}.s4 .note{margin-top:1cqw}
+.schedule{grid-template-columns:1.2fr 1fr;gap:1.8cqw}.schedule .panel{padding:1.4cqw}.schedule table{font-size:1.42cqw}.schedule td,.schedule th{padding:.35cqw .3cqw}.schedule td:nth-child(3){white-space:nowrap}.schedule figure img{height:23cqw}.schedule ul{margin-top:1cqw;font-size:1.7cqw}.schedule li+li{margin-top:.65cqw}
+.charttop,.chartbottom{display:flex;justify-content:space-between;align-items:center;gap:2cqw}.charttop{font-size:2.2cqw}.s6 figure{background:white;padding:1.2cqw;border-radius:1.4cqw}.s6 figure img{height:42cqw}.chartbottom p{font-size:1.85cqw;max-width:76%}.chartbottom .link{font-size:1.5cqw;white-space:nowrap}
+.milestones{position:relative;background:#fffdf8;color:var(--navy);padding:1cqw 2.5cqw 1cqw 4.5cqw;border-radius:2cqw}.milestones::before{content:'';position:absolute;left:2.2cqw;top:4cqw;bottom:4cqw;width:2px;background:#a6bed2}.milestone{position:relative;display:grid;grid-template-columns:1fr 1.25fr;gap:2cqw;align-items:center;padding:1.3cqw 0;border-bottom:1px solid #c6d7e3}.milestone::before{content:'';position:absolute;left:-2.8cqw;top:50%;width:1.15cqw;height:1.15cqw;background:var(--blue);transform:translateY(-50%) rotate(45deg)}.milestone:last-child{border:0}.milestone h3{font-size:1.95cqw;margin:0}.milestone-id{display:block;font-size:1.4cqw;color:#527aa1;margin-bottom:.25cqw}.milestone p{font-size:1.8cqw}.s7 .note{margin-top:auto}
+.s8 table{font-size:1.9cqw}.s8 td,.s8 th{padding:.85cqw}.conclusion{border-top:2px solid var(--cream);padding:1.7cqw 0 0}.conclusion h3{font-size:2.5cqw}.conclusion p{font-size:2.2cqw;max-width:95%}.refs{font-size:1.35cqw;margin-top:auto}.refs a{color:inherit}
+@page{size:12in 6.75in;margin:0}@media print{html,body{margin:0;padding:0;background:white}nav{display:none}.catalog{width:12in;max-width:none}.page{width:12in;height:6.75in;margin:0;box-shadow:none;break-after:page;break-inside:avoid;print-color-adjust:exact;-webkit-print-color-adjust:exact}.page:last-child{break-after:auto}}
+
+/* Widescreen composition */
+.page{gap:1.15cqw;font-size:1.65cqw} .page> *{flex-shrink:0} h2{font-size:4.8cqw} h3{font-size:1.95cqw;margin-bottom:.65cqw} .lead{font-size:1.95cqw} .panel{padding:1.3cqw} .note,.pill{font-size:1.45cqw;padding-top:.8cqw;padding-bottom:.8cqw} .s1{gap:2cqw} .s1 h2{font-size:10cqw} .subtitle{font-size:3cqw} .names{margin-top:1.8cqw;font-size:1.8cqw} .s2 li{font-size:1.8cqw} .s2 .panel:last-child{padding:1.5cqw} .requirements .panel{padding:.9cqw} .requirements table{font-size:1.23cqw} .requirements td,.requirements th{padding:.25cqw .35cqw} .requirements .panel+.panel{margin-top:.8cqw} .requirements .panel ul{font-size:1.28cqw} .s3 .note{font-size:1.25cqw} .diagrams img{height:25cqw} .diagrams p{font-size:1.5cqw} .diagrams h3{font-size:2cqw} .schedule .panel{padding:1cqw} .schedule table{font-size:1.24cqw} .schedule td,.schedule th{padding:.22cqw .3cqw} .schedule figure img{height:18cqw} .schedule ul{font-size:1.45cqw} .schedule li+li{margin-top:.35cqw} .s6 figure img{height:32cqw} .charttop{font-size:1.85cqw} .chartbottom p{font-size:1.5cqw} .milestone{padding:.8cqw 0} .milestone h3{font-size:1.65cqw} .milestone p{font-size:1.5cqw} .milestone-id{font-size:1.15cqw} .s8 table{font-size:1.6cqw} .s8 td,.s8 th{padding:.6cqw} .conclusion p{font-size:1.75cqw} .refs{font-size:1.2cqw}
+
+/* Penyesuaian kapsul seluruh slide */
+.page:not(.s1) .pill {
+  position: relative;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  padding: 10px 85px 10px 20px;
+  margin-top: 16px;
+  font-size: 16px;
+  line-height: 1.4;
+  font-weight: 400;
+  border-radius: 0 40px 40px 0;
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
+
+/* Aksen elips cream solid */
+.page:not(.s1) .pill::before {
+  width: 110px;
+  height: 100px;
+  right: -45px;
+  background: #f5f0e6;
+}
+
+/* Rapikan jarak pada slide milestone */
+.page.s7 .pill {
+  margin-top: 18px;
+}
+
+/* Posisikan seluruh slide di tengah */
+.catalog {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.catalog .page {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin-inline: auto;
+  box-sizing: border-box;
+}
+
+/* Perbaikan kapsul pada cover */
+.page.s1 .pill {
+  position: relative;
+  left: auto;
+  right: auto;
+  margin-left: 0;
+  margin-right: 0;
+  align-self: flex-start;
+  width: fit-content;
+  min-height: 44px;
+  padding: 12px 75px 12px 24px;
+  border-radius: 0 40px 40px 0;
+  box-sizing: border-box;
+}
